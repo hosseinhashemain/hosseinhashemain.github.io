@@ -1,0 +1,62 @@
+{
+  "app": { "title": "مدیریت زمین تنیس" },
+  "menu": { "calendar": "تقویم","resetDemo": "بازنشانی داده‌ی دمو", "reports": "گزارش‌ها" },
+  "calendar": { "previous": "روز قبل", "today": "امروز", "next": "روز بعد", "free": "خالی","cancelledMark": "کنسل‌شده",
+  "backToWeek": "بازگشت به هفته", "previousWeek": "هفته قبل", "nextWeek": "هفته بعد",
+  "thisWeek": "این هفته", "occupied": "{{booked}} از {{total}} ساعت اشغال","firstDay": "اول هفته", "lastDay": "آخر هفته",
+"weeks": "هفته‌ها", "currentWeek": "هفته جاری",
+"groups": { "training": "آموزشی", "recreational": "تفریحی", "other": "سایر", "closed": "تعطیل", "free": "خالی" } },
+  "sessionType": {
+    "training": "آموزشی", "recreational": "تفریحی", "corporate": "سازمانی",
+    "advertising": "تبلیغاتی", "maintenance": "تعمیرات", "cleaning": "نظافت"
+  },
+  "booking": {
+    "title": "رزرو سانس", "type": "نوع سانس", "coach": "مربی", "student": "شاگرد",
+    "none": "-", "save": "ذخیره", "cancel": "انصراف",
+    "conflict": {
+      "court": "این زمین در این ساعت رزرو است.",
+      "coach": "این مربی در این ساعت سانس دیگری دارد.",
+      "student": "این شاگرد در این ساعت سانس دیگری دارد."
+    },
+    "paid": "تعداد جلسات پرداختی (هفته‌ای یک جلسه)",
+    "summary": "مجموع {{total}} جلسه، شامل {{free}} جلسه رایگان"
+  },
+  "calendarSystem": { "jalali": "شمسی", "gregorian": "میلادی", "hijri": "قمری" },
+  "sessionDetails": {
+    "scheduleMakeup": "تعیین جبرانی", "makeupBooked": "جبرانی ثبت شده",
+  "title": "جزئیات سانس", "court": "زمین", "time": "ساعت", "type": "نوع",
+  "coach": "مربی", "students": "شاگردان",
+  "cancelledBy": "چه کسی کنسل کرده است؟", "cancel": "کنسل کردن سانس", "close": "بستن",
+  "rule": "اگر بازیکن کمتر از ۲۴ ساعت مانده کنسل کند، سانس سوخت می‌شود.",
+  "cancelledTitle": "این سانس کنسل شده است.",
+  "cause": { "player": "بازیکن", "coach": "مربی", "club": "باشگاه" },
+  "outcome": {
+    "makeup": "جلسه‌ی جبرانی به بازیکن تعلق می‌گیرد.",
+    "forfeited": "سانس سوخت شد و جبرانی ندارد.",
+    "extended": "دوره‌ی پکیج یک هفته تمدید می‌شود."
+  }
+},
+"makeup": {
+  "title": "تعیین جلسه‌ی جبرانی", "until": "مهلت جبرانی: تا {{date}}",
+  "date": "تاریخ", "hour": "ساعت", "court": "زمین", "save": "ثبت جبرانی", "cancel": "انصراف",
+  "problem": {
+    "past": "تاریخ جبرانی نمی‌تواند گذشته باشد.",
+    "afterEnd": "جبرانی باید تا پایان دوره‌ی پکیج باشد.",
+    "regularSlot": "جبرانی باید در روز و ساعتی غیر از زمان همیشگی کلاس باشد."
+  }
+},
+"notifications": {
+  "title": "اعلان‌ها", "close": "بستن", "empty": "اعلانی وجود ندارد.",
+  "lastSession": "آخرین جلسه", "today": "امروز", "daysLeft": "{{days}} روز مانده"
+},
+"reports": {
+  "coach": {
+    "title": "کارکرد و حقوق ماهانه‌ی مربیان",
+    "previousMonth": "ماه قبل", "thisMonth": "این ماه", "nextMonth": "ماه بعد",
+    "coach": "مربی", "worked": "ساعت کارکرد", "forfeited": "سوخت‌شده (پرداخت می‌شود)",
+    "planned": "برنامه‌ریزی‌شده", "cancelledByCoach": "کنسل مربی", "wage": "حقوق (تومان)",
+    "total": "جمع", "empty": "در این ماه سانس آموزشی ثبت نشده است.",
+    "note": "فقط سانس‌های آموزشی. سانس‌های گذشته حساب می‌شوند و سانس‌های بعد از امروز در ستون «برنامه‌ریزی‌شده» می‌مانند."
+  }
+}
+}

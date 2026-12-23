@@ -1,0 +1,63 @@
+{
+  "app": { "title": "Tennis Court Manager" },
+  "menu": { "calendar": "Calendar","resetDemo": "Reset demo data","reports": "Reports" },
+  "calendar": { "previous": "Previous day", "today": "Today", "next": "Next day", "free": "Free","cancelledMark": "Cancelled",
+  "firstDay": "Week start", "lastDay": "Week end",
+"backToWeek": "Back to week", "previousWeek": "Previous week", "nextWeek": "Next week",
+"thisWeek": "This week", "occupied": "{{booked}} of {{total}} slots occupied",
+"weeks": "Weeks", "currentWeek": "Current week",
+"groups": { "training": "Training", "recreational": "Recreational", "other": "Other", "closed": "Closed", "free": "Free" } },
+  "sessionType": {
+    "training": "Training", "recreational": "Recreational", "corporate": "Corporate",
+    "advertising": "Advertising", "maintenance": "Maintenance", "cleaning": "Cleaning"
+  },
+  "booking": {
+  "title": "Book a session", "type": "Session type", "coach": "Coach", "student": "Student",
+  "none": "-", "save": "Save", "cancel": "Cancel",
+  "conflict": {
+    "court": "This court is already booked at this hour.",
+    "coach": "This coach has another session at this hour.",
+    "student": "This student has another session at this hour."
+  },
+  "paid": "Paid sessions (one per week)",
+  "summary": "{{total}} sessions in total, including {{free}} free"
+},
+"calendarSystem": { "jalali": "Solar Hijri", "gregorian": "Gregorian", "hijri": "Hijri" },
+"sessionDetails": {
+  "scheduleMakeup": "Schedule makeup", "makeupBooked": "Makeup booked",
+  "title": "Session details", "court": "Court", "time": "Time", "type": "Type",
+  "coach": "Coach", "students": "Students",
+  "cancelledBy": "Cancelled by", "cancel": "Cancel session", "close": "Close",
+  "rule": "If a player cancels less than 24 hours ahead, the session is forfeited.",
+  "cancelledTitle": "This session is cancelled.",
+  "cause": { "player": "Player", "coach": "Coach", "club": "Club" },
+  "outcome": {
+    "makeup": "The player is owed a makeup session.",
+    "forfeited": "The session is forfeited, with no makeup.",
+    "extended": "The package period is extended by one week."
+  }
+},
+"makeup": {
+  "title": "Schedule a makeup session", "until": "Makeup deadline: {{date}}",
+  "date": "Date", "hour": "Hour", "court": "Court", "save": "Save makeup", "cancel": "Cancel",
+  "problem": {
+    "past": "The makeup date cannot be in the past.",
+    "afterEnd": "The makeup must fall within the package period.",
+    "regularSlot": "The makeup must not be on the regular weekday and hour."
+  }
+},
+"notifications": {
+  "title": "Notifications", "close": "Close", "empty": "No notifications.",
+  "lastSession": "Last session", "today": "today", "daysLeft": "{{days}} days left"
+},
+"reports": {
+  "coach": {
+    "title": "Monthly coach hours and pay",
+    "previousMonth": "Previous month", "thisMonth": "This month", "nextMonth": "Next month",
+    "coach": "Coach", "worked": "Worked hours", "forfeited": "Forfeited (paid)",
+    "planned": "Planned", "cancelledByCoach": "Cancelled by coach", "wage": "Pay (toman)",
+    "total": "Total", "empty": "No training sessions this month.",
+    "note": "Training sessions only. Past sessions are counted, later ones stay in the Planned column."
+  }
+}
+}

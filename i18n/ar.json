@@ -1,0 +1,63 @@
+{
+  "app": { "title": "إدارة ملاعب التنس" },
+  "menu": { "calendar": "التقويم","resetDemo": "إعادة ضبط بيانات العرض","reports": "التقارير" },
+  "calendar": { "previous": "اليوم السابق", "today": "اليوم", "next": "اليوم التالي", "free": "فارغ","cancelledMark": "ملغاة",
+  "firstDay": "بداية الأسبوع", "lastDay": "نهاية الأسبوع",
+"backToWeek": "العودة إلى الأسبوع", "previousWeek": "الأسبوع السابق", "nextWeek": "الأسبوع التالي",
+"thisWeek": "هذا الأسبوع", "occupied": "{{booked}} من {{total}} ساعة مشغولة",
+"weeks": "الأسابيع", "currentWeek": "الأسبوع الحالي",
+"groups": { "training": "تدريب", "recreational": "ترفيهي", "other": "أخرى", "closed": "مغلق", "free": "فارغ" } },
+  "sessionType": {
+    "training": "تدريب", "recreational": "ترفيهي", "corporate": "مؤسسي",
+    "advertising": "إعلاني", "maintenance": "صيانة", "cleaning": "تنظيف"
+  },
+  "booking": {
+  "title": "حجز حصة", "type": "نوع الحصة", "coach": "المدرب", "student": "اللاعب",
+  "none": "-", "save": "حفظ", "cancel": "إلغاء",
+  "conflict": {
+    "court": "هذا الملعب محجوز في هذه الساعة.",
+    "coach": "لدى هذا المدرب حصة أخرى في هذه الساعة.",
+    "student": "لدى هذا اللاعب حصة أخرى في هذه الساعة."
+  },
+  "paid": "عدد الحصص المدفوعة (حصة كل أسبوع)",
+  "summary": "المجموع {{total}} حصة، منها {{free}} مجانية"
+},
+"calendarSystem": { "jalali": "الشمسي الهجري", "gregorian": "الميلادي", "hijri": "الهجري" },
+"sessionDetails": {
+  "scheduleMakeup": "تحديد حصة تعويضية", "makeupBooked": "تم حجز التعويض",
+  "title": "تفاصيل الحصة", "court": "الملعب", "time": "الوقت", "type": "النوع",
+  "coach": "المدرب", "students": "اللاعبون",
+  "cancelledBy": "من ألغى الحصة؟", "cancel": "إلغاء الحصة", "close": "إغلاق",
+  "rule": "إذا ألغى اللاعب قبل أقل من ٢٤ ساعة تُحتسب الحصة مستهلكة.",
+  "cancelledTitle": "هذه الحصة ملغاة.",
+  "cause": { "player": "اللاعب", "coach": "المدرب", "club": "النادي" },
+  "outcome": {
+    "makeup": "يحق للاعب حصة تعويضية.",
+    "forfeited": "احتُسبت الحصة مستهلكة دون تعويض.",
+    "extended": "تُمدَّد فترة الباقة أسبوعًا واحدًا."
+  }
+},
+"makeup": {
+  "title": "تحديد حصة تعويضية", "until": "آخر موعد للتعويض: {{date}}",
+  "date": "التاريخ", "hour": "الساعة", "court": "الملعب", "save": "حفظ التعويض", "cancel": "إلغاء",
+  "problem": {
+    "past": "لا يمكن أن يكون تاريخ التعويض في الماضي.",
+    "afterEnd": "يجب أن يقع التعويض ضمن فترة الباقة.",
+    "regularSlot": "يجب ألا يكون التعويض في يوم وساعة الحصة المعتادة."
+  }
+},
+"notifications": {
+  "title": "الإشعارات", "close": "إغلاق", "empty": "لا توجد إشعارات.",
+  "lastSession": "آخر حصة", "today": "اليوم", "daysLeft": "متبقي {{days}} يوم"
+},
+"reports": {
+  "coach": {
+    "title": "ساعات المدربين وأجورهم الشهرية",
+    "previousMonth": "الشهر السابق", "thisMonth": "هذا الشهر", "nextMonth": "الشهر التالي",
+    "coach": "المدرب", "worked": "ساعات العمل", "forfeited": "مستهلكة (مدفوعة)",
+    "planned": "مخطط", "cancelledByCoach": "إلغاء المدرب", "wage": "الأجر (تومان)",
+    "total": "المجموع", "empty": "لا توجد حصص تدريب هذا الشهر.",
+    "note": "حصص التدريب فقط. تُحتسب الحصص الماضية وتبقى اللاحقة في عمود مخطط."
+  }
+}
+}
